@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="bootstrap-icons-1.10.5/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <title>Cambodia Restaurant</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-fork-knife"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M13 .5c0-.276-.226-.506-.498-.465-1.703.257-2.94 2.012-3 8.462a.5.5 0 0 0 .498.5c.56.01 1 .13 1 1.003v5.5a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5zM4.25 0a.25.25 0 0 1 .25.25v5.122a.128.128 0 0 0 .256.006l.233-5.14A.25.25 0 0 1 5.24 0h.522a.25.25 0 0 1 .25.238l.233 5.14a.128.128 0 0 0 .256-.006V.25A.25.25 0 0 1 6.75 0h.29a.5.5 0 0 1 .498.458l.423 5.07a1.69 1.69 0 0 1-1.059 1.711l-.053.022a.92.92 0 0 0-.58.884L6.47 15a.971.971 0 1 1-1.942 0l.202-6.855a.92.92 0 0 0-.58-.884l-.053-.022a1.69 1.69 0 0 1-1.059-1.712L3.462.458A.5.5 0 0 1 3.96 0z"
+            /></svg
+          >Restaurant</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#menuSection">Menu</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li>
+                  <a class="dropdown-item" href="#locationSection">Location</a>
+                </li>
+                <li><a class="dropdown-item" href="#aboutus">About Us</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#contact">Contact</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+          <!-- Switch -->
+          <div class="form-check form-switch mx-3">
+            <input
+              class="form-check-input"
+              type="checkbox"
+              id="mySwitch"
+              name="darkmode"
+              value="yes"
+            />
+            <label class="form-check-label" for="mySwitch">Dark Mode</label>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#demo"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <!-- The slideshow/carousel -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="IMG_6311-Recovered-1024x692 (1).jpg"
+            alt="Los Angeles"
+            class="d-block"
+            style="width: 100%; height: 70vh; object-fit: cover"
+          />
+          <div class="carousel-caption">
+            <h3>Los Angeles</h3>
+            <p>We had such a great time in LA!</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="F3384V17-scaled.jpg"
+            alt="Chicago"
+            class="d-block"
+            style="width: 100%; height: 70vh; object-fit: cover"
+          />
+          <div class="carousel-caption">
+            <h3>Chicago</h3>
+            <p>Thank you, Chicago!</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img
+            src="ca5ba1_2896a205077d4a3bbaadc301115d6716~mv2.avif"
+            alt="New York"
+            class="d-block"
+            style="width: 100%; height: 70vh; object-fit: cover"
+          />
+          <div class="carousel-caption">
+            <h3>New York</h3>
+            <p>We love the Big Apple!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left and right controls/icons -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#demo"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#demo"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+    <br />
+
+    <!-- content  -->
+
+    <section
+      id="heroSection"
+      style="background-color: #eae6dc"
+      class="py-5 text-center"
+    >
+      <div class="container py-4">
+        <h2
+          class="mb-4"
+          style="letter-spacing: 2px"
+          data-aos="fade-down"
+          data-aos-duration="800"
+        >
+          RESTAURANT
+        </h2>
+
+        <p
+          class="mx-auto mb-3"
+          style="max-width: 780px"
+          data-aos="fade-up"
+          data-aos-duration="800"
+          data-aos-delay="200"
+        >
+          Malis is a high-end Cambodian restaurant that prides itself on
+          offering <em>Living Cambodian Cuisine.</em> Through dedicated
+          research, practice, and promotion of Cambodian culinary traditions,
+          Malis strives to preserve the nation's rich food heritage for
+          generations to come.
+        </p>
+
+        <p
+          class="mx-auto mb-5"
+          style="max-width: 780px"
+          data-aos="fade-up"
+          data-aos-duration="800"
+          data-aos-delay="400"
+        >
+          Malis Cambodian Cuisine draws inspiration from the ancient Angkor
+          period, offering a unique flavor profile created through a masterful
+          blend of spices. Each dish reflects Cambodia's rich botanical
+          heritage.
+        </p>
+
+        <div data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
+          <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3">
+            <div class="fill"></div>
+            <span><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span>
+          </a>
+          <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3">
+            <div class="fill"></div>
+            <span><i class="bi bi-cup-hot me-2"></i> Book your table</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Menu -->
+    <section
+      id="menuSection"
+      class="py-5 mt-4"
+      style="background-color: #eae6dc"
+    >
+      <div class="container">
+        <h2 class="mb-4 text-center" style="letter-spacing: 2px">Our Menu</h2>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="Gemini_Generated_Image_lmhzddlmhzddlmhz.png"
+                alt="Card image"
+              />
+              <div class="card-body">
+                <div class="mb-2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                </div>
+
+                <h4 class="card-title">នំបញ្ចុក</h4>
+                <p class="card-text text-muted small flex-grow-1">
+                  "A Masterpiece of Heritage and Taste." Experience Phnom Penh’s
+                  ultimate comfort food. Perfectly fermented noodles meets a
+                  vibrant, aromatic fish gravy and a colorful bouquet of fresh
+                  local botanicals <br />
+                  <br />
+                </p>
+
+                <div
+                  class="d-flex justify-content-between align-items-center pt-2 border-top mt-2"
+                >
+                  <span class="fw-bold">២០០០០ ៛</span>
+                  <button class="btn btn-sm rounded-pill order-btn">
+                    Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <img
+                class="card-img-top"
+                src="Gemini_Generated_Image_8ipw6z8ipw6z8ipw.png"
+                alt="Card image"
+              />
+              <div class="card-body">
+                <div class="mb-2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                </div>
+
+                <h4 class="card-title">អាម៉ុកត្រី</h4>
+                <p class="card-text text-muted small flex-grow-1">
+                  Experience the rich, aromatic flavors of Cambodia's national
+                  dish. Gently steamed in a banana leaf bowl, this savory fish
+                  curry features a delicate blend of coconut milk, lemongrass
+                  kroeung paste, and fresh herbs.
+                </p>
+
+                <div
+                  class="d-flex justify-content-between align-items-center pt-2 border-top mt-3"
+                >
+                  <span class="fw-bold">២០០០០ ៛​</span>
+                  <button
+                    class="btn btn-sm rounded-pill order-btn"
+                    style="border: 1px"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <img class="card-img-top" src="output.jpg" alt="Card image" />
+              <div class="card-body">
+                <div class="mb-2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-star"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"
+                    />
+                  </svg>
+                </div>
+
+                <h4 class="card-title">បាយឆាលុកលាក់</h4>
+                <p class="card-text text-muted small flex-grow-1">
+                  Savor a true Khmer classic! Tender, juicy marinated beef cubes
+                  stir-fried to perfection, served over fragrant fried rice
+                  alongside a zesty lime and pepper dipping sauce.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center pt-2 border-top mt-4"
+                >
+                  <span class="fw-bold"> 1០០០០ ៛ </span>
+                  <button class="btn btn-sm rounded-pill order-btn">
+                    Order
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- more col items here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section
+      id="locationSection"
+      class="py-5 mt-4"
+      style="background-color: #eae6dc"
+    >
+      <div class="container">
+        <!-- PHNOM PENH -->
+        <div class="row align-items-center mt-4 gx-5">
+          <div class="col-md-6" data-aos="fade-right" data-aos-duration="800">
+            <h5 style="letter-spacing: 2px" class="text-center fst-italic">
+              MALIS PHNOM PENH
+            </h5>
+
+            <!-- mobile image -->
+            <div
+              class="d-block d-md-none my-3"
+              data-aos="fade-right"
+              data-aos-duration="800"
+              data-aos-delay="100"
+            >
+              <img
+                src="IMG_6311-Recovered-1024x692 (1).jpg"
+                alt="Location Image"
+                class="img-fluid rounded location-img"
+              />
+            </div>
+
+            <p class="text-break fs-6">
+              Malis serves Living Cambodian Cuisine in a tranquil courtyard with
+              flowing fish pond, greeneries & intricate architecture surrounded
+              by indoor seating. Open for breakfast, lunch and dinner, Malis
+              also offers private dining rooms for business lunches or special
+              events.
+            </p>
+
+            <div class="d-none d-md-flex gap-3">
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span
+                  ><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span
+                >
+              </a>
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- desktop image -->
+          <div
+            class="col-md-6 d-none d-md-block"
+            data-aos="fade-left"
+            data-aos-duration="800"
+          >
+            <img
+              src="IMG_6311-Recovered-1024x692 (1).jpg"
+              alt="Location Image"
+              class="img-fluid rounded location-img"
+            />
+          </div>
+
+          <!-- mobile buttons -->
+          <div
+            class="col-12 d-flex d-md-none gap-3 mt-3 justify-content-center"
+            data-aos="fade-up"
+            data-aos-duration="600"
+          >
+            <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+              <div class="fill"></div>
+              <span><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span>
+            </a>
+            <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+              <div class="fill"></div>
+              <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- SIEM REAP -->
+        <div class="row align-items-center mt-5 gx-5">
+          <!-- desktop image -->
+          <div
+            class="col-md-6 d-none d-md-block"
+            data-aos="fade-right"
+            data-aos-duration="800"
+          >
+            <img
+              src="Gemini_Generated_Image_8ipw6z8ipw6z8ipw.png"
+              alt="Location Image"
+              class="img-fluid rounded location-img"
+            />
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left" data-aos-duration="800">
+            <h5 style="letter-spacing: 2px" class="text-center fst-italic">
+              MALIS SIEM REAP
+            </h5>
+
+            <!-- mobile image -->
+            <div
+              class="d-block d-md-none my-3"
+              data-aos="fade-left"
+              data-aos-duration="800"
+              data-aos-delay="100"
+            >
+              <img
+                src="Gemini_Generated_Image_8ipw6z8ipw6z8ipw.png"
+                alt="Location Image"
+                class="img-fluid rounded location-img"
+              />
+            </div>
+
+            <p class="text-break fs-6">
+              Located in the heart of Siem Reap, just minutes from the iconic
+              Angkor Wat, Malis Siem Reap is a culinary gem that celebrates
+              Living Cambodian Cuisine. Its peaceful terrace, surrounded by lush
+              greenery, offers a tranquil setting to enjoy the rich flavors of
+              traditional Cambodian dishes.
+            </p>
+
+            <div class="d-none d-md-flex gap-3">
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span
+                  ><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span
+                >
+              </a>
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+              </a>
+            </div>
+
+            <!-- mobile buttons -->
+            <div
+              class="col-12 d-flex d-md-none gap-3 mt-3 justify-content-center"
+              data-aos="fade-up"
+              data-aos-duration="600"
+            >
+              <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+                <div class="fill"></div>
+                <span
+                  ><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span
+                >
+              </a>
+              <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+                <div class="fill"></div>
+                <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- MALIS KTI -->
+        <div class="row align-items-center mt-5 gx-5">
+          <div class="col-md-6" data-aos="fade-right" data-aos-duration="800">
+            <h5 style="letter-spacing: 2px" class="text-center fst-italic">
+              MALIS KTI
+            </h5>
+
+            <!-- mobile image -->
+            <div
+              class="d-block d-md-none my-3"
+              data-aos="fade-right"
+              data-aos-duration="800"
+              data-aos-delay="100"
+            >
+              <img
+                src="Gemini_Generated_Image_8ipw6z8ipw6z8ipw.png"
+                alt="Location Image"
+                class="img-fluid rounded location-img"
+              />
+            </div>
+
+            <p class="text-break fs-6">
+              Located at Techo International Airport, Malis KTI is a culinary
+              gem celebrating Living Cambodian Cuisine. While awaiting your
+              flight, indulge in the rich flavors of authentic Cambodian dishes,
+              thoughtfully crafted to reflect the nation's heritage.
+            </p>
+
+            <div class="d-none d-md-flex gap-3">
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span
+                  ><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span
+                >
+              </a>
+              <a
+                href="#"
+                class="btn btn-sm rounded-pill px-3 py-2 ani-btn mt-3"
+              >
+                <div class="fill"></div>
+                <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- desktop image -->
+          <div
+            class="col-md-6 d-none d-md-block"
+            data-aos="fade-left"
+            data-aos-duration="800"
+          >
+            <img
+              src="Gemini_Generated_Image_8ipw6z8ipw6z8ipw.png"
+              alt="Location Image"
+              class="img-fluid rounded location-img"
+            />
+          </div>
+
+          <!-- mobile buttons -->
+          <div
+            class="col-12 d-flex d-md-none gap-3 mt-3 justify-content-center"
+            data-aos="fade-up"
+            data-aos-duration="600"
+          >
+            <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+              <div class="fill"></div>
+              <span><i class="bi bi-cup-hot me-2"></i> Discover our Menu</span>
+            </a>
+            <a href="#" class="btn btn-sm rounded-pill px-3 py-2 ani-btn">
+              <div class="fill"></div>
+              <span><i class="bi bi-calendar me-2"></i> Book your table</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about us -->
+    <section id="aboutus" class="py-5 mt-4" style="background-color: #eae6dc">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 text-center">
+            <img
+              src="MicrosoftTeams-image-3-2048x1100.jpg"
+              alt=""
+              class="img-fluid"
+            />
+            <h5 class="pt-3">CHEFS</h5>
+            <p class="fs-6">
+              At Malis, experience the legacy of Cambodia’s renowned Master Chef
+              Luu Meng, whose vision and passion shape every dish on our menu.
+              His commitment to preserving and elevating Cambodian cuisine
+              ensures an unparalleled culinary journey for all who dine with us.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container pt-3" id="contact">
+      <div class="d-flex justify-content-center">
+        <h4>Contact</h4>
+      </div>
+      <p>Find us at some address at some place or call us at 05050515-122330</p>
+      <p>
+        <span class="badge bg-secondary h3">FYI !</span> We offer full-service
+        catering for any event, large or small. We understand your needs and we
+        will cater the food to satisfy the biggerst criteria of them all, both
+        look and taste.
+      </p>
+      <h4>
+        <span class="fw-bold">Reserve</span> a table, ask for today's special or
+        just send us a message:
+      </h4>
+      <form>
+        <div class="mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control" placeholder="John Doe" />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            placeholder="john@email.com"
+          />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- Brand Column -->
+          <div class="col-md-4">
+            <h5 class="fw-bold mb-3">Malis Restaurant</h5>
+            <p class="text-secondary">
+              Experience the finest Cambodian cuisine in an elegant setting. We
+              bring tradition to your table.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-md-4">
+            <h6 class="fw-bold mb-3 text-uppercase">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="# " class="text-secondary text-decoration-none"
+                  >Home</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="#menuSection"
+                  class="text-secondary text-decoration-none"
+                  >Menu</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#aboutus" class="text-secondary text-decoration-none"
+                  >About</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#contact" class="text-secondary text-decoration-none"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div class="col-md-4">
+            <h6 class="fw-bold mb-3 text-uppercase">Follow Us</h6>
+            <div class="d-flex gap-3 fs-4">
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                class="text-secondary text-decoration-none"
+              >
+                <i class="bi bi-youtube"></i>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-youtube"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                class="text-secondary text-decoration-none"
+              >
+                <i class="bi bi-facebook"></i>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-facebook"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                class="text-secondary text-decoration-none"
+              >
+                <i class="bi bi-instagram"></i>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-instagram"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://tiktok.com"
+                target="_blank"
+                class="text-secondary text-decoration-none"
+              >
+                <i class="bi bi-tiktok"></i>
+
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-tiktok"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"
+                  />
+                </svg>
+              </a>
+            </div>
+            <p class="text-secondary mt-3 mb-0">
+              <i class="bi bi-telephone-fill me-2"></i>05050515-122330
+            </p>
+            <p class="text-secondary mt-2">
+              <i class="bi bi-geo-alt-fill me-2"></i>Phnom penh,Your motherinlaw
+              home :)
+            </p>
+          </div>
+        </div>
+
+        <hr class="border-secondary mt-4" />
+
+        <!-- Bottom Bar -->
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-center"
+        >
+          <p class="text-secondary mb-0 small">
+            &copy; 2025 Malis Restaurant. All rights reserved.
+          </p>
+          <p class="text-secondary mb-0 small">
+            Made with <i class="bi bi-heart-fill text-danger"></i> in Cambodia
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        offset: 80,
+      });
+    </script>
+
+    <script>
+      const toggle = document.getElementById("mySwitch");
+      const navbar = document
+        .getElementById("navbarSupportedContent")
+        .closest(".navbar");
+      const section = document.getElementById("heroSection");
+      const menuSection = document.getElementById("menuSection");
+      const locationSection = document.getElementById("locationSection");
+      const about = document.getElementById("aboutus");
+      const contacts = document.getElementById("contact");
+
+      toggle.addEventListener("change", function () {
+        if (this.checked) {
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+          navbar.classList.remove("navbar-light", "bg-light");
+          navbar.classList.add("navbar-dark", "bg-dark");
+          section.style.backgroundColor = "#1a1a1a";
+          section.style.color = "white";
+          menuSection.style.backgroundColor = "#1a1a1a";
+          menuSection.style.color = "white";
+          locationSection.style.backgroundColor = "#1a1a1a";
+          locationSection.style.color = "white";
+          about.style.backgroundColor = "#1a1a1a";
+          about.style.color = "white";
+          contacts.style.backgroundColor = "#1a1a1a";
+          contacts.style.color = "white";
+        } else {
+          document.documentElement.setAttribute("data-bs-theme", "light");
+          navbar.classList.remove("navbar-dark", "bg-dark");
+          navbar.classList.add("navbar-light", "bg-light");
+
+          section.style.backgroundColor = "";
+          section.style.color = "";
+          menuSection.style.backgroundColor = "";
+          menuSection.style.color = "";
+          about.style.backgroundColor = "";
+          about.style.color = "";
+          contacts.style.backgroundColor = "";
+          contacts.style.color = "";
+        }
+      });
+    </script>
+  </body>
+</html>
